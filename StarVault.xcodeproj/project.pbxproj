@@ -6,14 +6,22 @@
 	objectVersion = 110;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		6447185330C49FDA0087AA2F /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 6447185230C49FDA0087AA2F /* GoogleSignIn */; };
+		6447185530C49FDA0087AA2F /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 6447185430C49FDA0087AA2F /* GoogleSignInSwift */; };
+		6447185830C4A0F10087AA2F /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 6447185730C4A0F10087AA2F /* FirebaseAuth */; };
+		6447185A30C4A1050087AA2F /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 6447185930C4A1050087AA2F /* FirebaseFirestore */; };
+		6447185C30C4A1160087AA2F /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 6447185B30C4A1160087AA2F /* FirebaseCore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		6447170430ADF7840087AA2F /* StarVault.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StarVault.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		6447170630ADF7840087AA2F /* StarVault */ = {
+		6447181630C4947E0087AA2F /* New Folder */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = StarVault;
+			path = "New Folder";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -22,6 +30,11 @@
 		6447170130ADF7840087AA2F /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
+				6447185330C49FDA0087AA2F /* GoogleSignIn in Frameworks */,
+				6447185C30C4A1160087AA2F /* FirebaseCore in Frameworks */,
+				6447185A30C4A1050087AA2F /* FirebaseFirestore in Frameworks */,
+				6447185830C4A0F10087AA2F /* FirebaseAuth in Frameworks */,
+				6447185530C49FDA0087AA2F /* GoogleSignInSwift in Frameworks */,
 			);
 		};
 /* End PBXFrameworksBuildPhase section */
@@ -30,7 +43,8 @@
 		644716FB30ADF7840087AA2F = {
 			isa = PBXGroup;
 			children = (
-				6447170630ADF7840087AA2F /* StarVault */,
+				6447181630C4947E0087AA2F /* New Folder */,
+				6447185630C4A0F10087AA2F /* Frameworks */,
 				6447170530ADF7840087AA2F /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +55,13 @@
 				6447170430ADF7840087AA2F /* StarVault.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		6447185630C4A0F10087AA2F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -57,9 +78,16 @@
 			buildRules = (
 			);
 			fileSystemSynchronizedGroups = (
-				6447170630ADF7840087AA2F /* StarVault */,
+				6447181630C4947E0087AA2F /* New Folder */,
 			);
 			name = StarVault;
+			packageProductDependencies = (
+				6447185230C49FDA0087AA2F /* GoogleSignIn */,
+				6447185430C49FDA0087AA2F /* GoogleSignInSwift */,
+				6447185730C4A0F10087AA2F /* FirebaseAuth */,
+				6447185930C4A1050087AA2F /* FirebaseFirestore */,
+				6447185B30C4A1160087AA2F /* FirebaseCore */,
+			);
 			productName = StarVault;
 			productReference = 6447170430ADF7840087AA2F /* StarVault.app */;
 			productType = "com.apple.product-type.application";
@@ -76,6 +104,7 @@
 				TargetAttributes = {
 					6447170330ADF7840087AA2F = {
 						CreatedOnToolsVersion = 27.0;
+						LastSwiftMigration = 2700;
 					};
 				};
 			};
@@ -88,6 +117,10 @@
 			);
 			mainGroup = 644716FB30ADF7840087AA2F;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				6447185030C49F900087AA2F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				6447185130C49FDA0087AA2F /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 6447170530ADF7840087AA2F /* Products */;
 			projectDirPath = "";
@@ -241,11 +274,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 6GJ9F75AAC;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Unlock StarVault's Encrypted Observation Vault";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -262,6 +297,8 @@
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "New Folder/StarVault/Models/StarVault-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -273,11 +310,13 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 6GJ9F75AAC;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Unlock StarVault's Encrypted Observation Vault";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -294,6 +333,7 @@
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "New Folder/StarVault/Models/StarVault-Bridging-Header.h";
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -320,6 +360,53 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		6447185030C49F900087AA2F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.2.0;
+			};
+		};
+		6447185130C49FDA0087AA2F /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		6447185230C49FDA0087AA2F /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6447185130C49FDA0087AA2F /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		6447185430C49FDA0087AA2F /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6447185130C49FDA0087AA2F /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		6447185730C4A0F10087AA2F /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6447185030C49F900087AA2F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		6447185930C4A1050087AA2F /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6447185030C49F900087AA2F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		6447185B30C4A1160087AA2F /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6447185030C49F900087AA2F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 644716FC30ADF7840087AA2F /* Project object */;
 	validationLevel = 1;
