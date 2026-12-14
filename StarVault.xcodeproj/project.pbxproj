@@ -12,10 +12,12 @@
 		6447185830C4A0F10087AA2F /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 6447185730C4A0F10087AA2F /* FirebaseAuth */; };
 		6447185A30C4A1050087AA2F /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 6447185930C4A1050087AA2F /* FirebaseFirestore */; };
 		6447185C30C4A1160087AA2F /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 6447185B30C4A1160087AA2F /* FirebaseCore */; };
+		6480098B30D0AECB00B07942 /* StarVaultAppProposal (2).pdf in Resources */ = {isa = PBXBuildFile; fileRef = 6480098A30D0AECB00B07942 /* StarVaultAppProposal (2).pdf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		6447170430ADF7840087AA2F /* StarVault.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StarVault.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6480098A30D0AECB00B07942 /* StarVaultAppProposal (2).pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = "StarVaultAppProposal (2).pdf"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -45,6 +47,7 @@
 			children = (
 				6447181630C4947E0087AA2F /* New Folder */,
 				6447185630C4A0F10087AA2F /* Frameworks */,
+				6480098A30D0AECB00B07942 /* StarVaultAppProposal (2).pdf */,
 				6447170530ADF7840087AA2F /* Products */,
 			);
 			sourceTree = "<group>";
@@ -135,6 +138,7 @@
 		6447170230ADF7840087AA2F /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			files = (
+				6480098B30D0AECB00B07942 /* StarVaultAppProposal (2).pdf in Resources */,
 			);
 		};
 /* End PBXResourcesBuildPhase section */
